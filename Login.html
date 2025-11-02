@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+  body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0; 
+  }
+
+  .login{
+    display: flex;
+    width: 60%;
+    height: 60%;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  }
+
+  .form{
+    flex: 2;
+    background-color:#ddfc70;
+    text-align: right;
+    justify-items: center;
+    color: rgb(196, 163, 19);
+    padding: 2rem;
+    padding-top: 3rem;
+  }
+
+  input{
+    text-align: right;
+    border-radius: 10px;
+    width: 15rem;
+    border: none;
+    border-bottom: 2px solid #fff;
+    border-right: 2px solid #fff;
+    padding: 0.7rem;
+    margin: 0.5rem;
+    background-color:#e7faa2;
+  }
+
+  input::placeholder {
+  color: rgb(207, 176, 36);
+  opacity: 1;
+  }
+
+  .pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  
+  display: block;   
+  }
+  
+  .pic{
+    flex:3;
+    justify-items: center;
+  }
+
+  button{
+    margin-top: 1rem;
+    text-align: center;
+    border-radius: 10px;
+    font-size: medium;
+    width: 16rem;
+    border: none;
+    background-color: rgb(207, 176, 36);
+    color: white;
+    
+  }
+  
+  .test{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: small;
+  }
+
+  recover-label{
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    white-space: nowrap;
+    font-size: x-small;
+    cursor: pointer;
+  }
+
+  .recover-label input[type="checkbox"]{
+    width: 0.8rem;
+    height: 0.8rem;
+    margin: 0;
+  }
+
+  .fp{
+    font-size: x-small;
+    white-space: nowrap;
+  }
+  </style>
+</head>
+<body>
+  <div class="login">
+    <div class="pic">
+      <img src="images/wallpaper.jpg"/>
+    </div>
+    <div class="form">
+      <h3>ورود کاربر</h3>
+      <input type="text" id="name" placeholder="نام کاربری">
+      <input type="password" id="password" placeholder="رمز عبور">
+    <div class="test">
+      <label class="recover-label" for="recover">
+        <input id="recover" type="checkbox" />
+        بازیابی رمز عبور
+      </label>
+      <a class="fp" href="#">رمز خود را فراموش کردید؟</a>
+    </div>
+      <button>ورود</button>
+    </div>
+    
+  </div>
+</body>
+</html>
